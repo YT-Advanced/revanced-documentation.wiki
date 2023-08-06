@@ -1,0 +1,2 @@
+### Q. Why the name is ReX?
+### A. First, today, 06/08/2023, inotia00 changed his Telegram name to X :))) So I choose ReX because I want to continue inotia00 work. Second, ReX also can be understood as Revanced Extended.
