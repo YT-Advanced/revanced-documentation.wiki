@@ -22,6 +22,6 @@
 ### 3. Extra: Include / Exclude patches
 * You can include or exclude all patches.
 
-※ Read [this document](https://github.com/inotia00/revanced-documentation/wiki/Options-Information-about-the-patch) for a list of patches you can include or exclude.
+※ Read [this document](https://github.com/YT-Advanced/revanced-documentation/wiki/Options-Information-about-the-patch) for a list of patches you can include or exclude.
 
 ※ Read [this document](https://github.com/ReVanced-Extended-Community/Patches-Documentation) to see a screenshot of each patch.
