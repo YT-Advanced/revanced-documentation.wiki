@@ -1,6 +1,6 @@
 # Options: Information about the patch
-### [YouTube](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-comgoogleandroidyoutube)
-### [YouTube Music](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-comgoogleandroidappsyoutubemusic)
+### [YouTube](https://github.com/YT-Advanced/ReX-patches#-comgoogleandroidyoutube)
+### [YouTube Music](https://github.com/YT-Advanced/ReX-patches#-comgoogleandroidappsyoutubemusic)
 # Patches that need to be included or excluded depending on the situation
 ## If you want the ROOT version:
 * Don't Select MicroG Support
