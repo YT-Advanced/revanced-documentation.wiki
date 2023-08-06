@@ -3,37 +3,27 @@
 * #### [ReVanced Patches](https://github.com/YT-Advanced/ReX-patches/releases/latest)
 * #### [ReVanced Integrations](https://github.com/YT-Advanced/ReX-integrations/releases/latest)
 # Using ReVanced CLI (PC)
+### For Root users
 1. Make sure your phone is connected
 ```
 adb shell exit
 ```
-2-1. If you plan to use the root variant, check if you have root access
+2. Check if you have root access
 ```
 adb shell su -c exit
 ```
-2-2. If you plan to use the root variant, copy the ADB device name
+3. Copy the ADB device name
 ```
 adb devices
 ```
-2-3. If you plan to use the root variant, please install youtube (or youtube music) on your device first.
+4. Install youtube (or youtube music) on your device first.
 ```
 adb install -r youtube.apk
 ```
 ```
 adb install -r youtube-music.apk
 ```
-Run the CLI
-```
-# Non-Root
-# For YouTube, use the option '--rip-lib' to remove the architecture (e.g. --rip-lib=x86 --rip-lib=x86_64 ...)
-
-java -jar revanced-cli-all.jar \
- -a youtube.apk \
- -c \
- -o revanced.apk \
- -m app-release-unsigned.apk \
- -b revanced-patches.jar
-```
+5. Run the CLI
 ```
 # Root
 # For YouTube, use the option '--rip-lib' to remove the architecture (e.g. --rip-lib=x86 --rip-lib=x86_64 ...)
@@ -51,4 +41,22 @@ java -jar revanced-cli-all.jar \
  -e microg-support \
  --mount
 ```
+### For Non-Root users
+1. Make sure your phone is connected
+```
+adb shell exit
+```
+2. Run the CLI
+```
+# Non-Root
+# For YouTube, use the option '--rip-lib' to remove the architecture (e.g. --rip-lib=x86 --rip-lib=x86_64 ...)
+
+java -jar revanced-cli-all.jar \
+ -a youtube.apk \
+ -c \
+ -o revanced.apk \
+ -m app-release-unsigned.apk \
+ -b revanced-patches.jar
+```
+
 If you need the list of patches available, pass in `-l`.
