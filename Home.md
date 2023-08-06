@@ -15,5 +15,5 @@ Wiki
     * [Common](https://github.com/YT-Advanced/revanced-documentation/wiki/Method-3.-Using-RVX-Manager-(Android)#common)
     * [NON-ROOT environment](https://github.com/YT-Advanced/revanced-documentation/wiki/Method-3.-Using-RVX-Manager-(Android)#non-root-environment)
     * [ROOT environment](https://github.com/YT-Advanced/revanced-documentation/wiki/Method-3.-Using-RVX-Manager-(Android)#root-environment)
-  * [Method 4. Using Revancify (Android - termux)](https://github.com/YT-Advanced/revanced-documentation/wiki/Method-4.-Using-Revancify-(Android---termux))
+  * [Method 4. Using Revancify (Android - termux)](https://github.com/YT-Advanced/revanced-documentation/wiki/Method-4.-Using-Revancify-(Android-termux))
 * [Information about the patch](https://github.com/YT-Advanced/revanced-documentation/wiki/Options-Information-about-the-patch)
