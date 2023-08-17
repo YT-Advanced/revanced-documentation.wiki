@@ -14,7 +14,7 @@
 
 ※ For YouTube Music, all versions are supported​
 
-### 2. Download the supported version of YouTube / YouTube Music from APKMirror and install it on your device.
+### 2. Download the supported version of YouTube / YouTube Music from APKMirror.
 ![image](https://github.com/YT-Advanced/revanced-documentation/assets/70064328/19a61b82-d9f8-4765-90b3-2af56ddd5647)
 
 ※ You must download the nodpi version.
