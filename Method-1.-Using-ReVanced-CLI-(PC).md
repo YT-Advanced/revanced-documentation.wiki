@@ -27,19 +27,17 @@ adb install -r youtube-music.apk
 ```
 # Root
 # For YouTube, use the option '--rip-lib' to remove the architecture (e.g. --rip-lib=x86 --rip-lib=x86_64 ...)
-# In the case of YouTube you want to exlude the patch 'microg-support' with the option '-e'.
-# The option '-e' allows you to exclude patches (e.g. -e microg-support -e theme ...).
-# The option '-i' allows you to include patches (e.g. -i materialyou ...)
+# In the case of YouTube you want to exlude the patch 'microg-support' with the option '--exclude'.
+# The option '--exclude' allows you to exclude patches (e.g. --exclude microg-support --exclude theme ...).
+# The option '--include' allows you to include patches (e.g. --include materialyou ...)
 
-java -jar revanced-cli-all.jar \
- -a youtube.apk \
- -c \
- -d device-name \
- -o revanced.apk \
- -m app-release-unsigned.apk \
- -b revanced-patches.jar \
- -e microg-support \
- --mount
+java -jar revanced-cli.jar patch \
+ --patch-bundle ReX-patches.jar \
+ --exclude microg-support \
+ --out output.apk \
+ --device-serial <device-serial> \
+ --mount \
+ youtube.apk
 ```
 ### For Non-Root users
 1. Make sure your phone is connected
@@ -50,13 +48,18 @@ adb shell exit
 ```
 # Non-Root
 # For YouTube, use the option '--rip-lib' to remove the architecture (e.g. --rip-lib=x86 --rip-lib=x86_64 ...)
-
-java -jar revanced-cli-all.jar \
- -a youtube.apk \
- -c \
- -o revanced.apk \
- -m app-release-unsigned.apk \
- -b revanced-patches.jar
+java -jar revanced-cli.jar patch \
+ --patch-bundle ReX-patches.jar \
+ --out output.apk \
+ --device-serial <device-serial> \
+ input.apk
 ```
 
-If you need the list of patches available, pass in `-l`.
+If you need the list of patches available, use this command.
+```
+java -jar revanced-cli.jar list-patches \
+ --with-packages \
+ --with-versions \
+ --with-options \
+ revanced-patches.jar
+```
