@@ -1,6 +1,6 @@
 # Information
-### 1. This document is a guide on how to build ReVanced Extended using the RVX Manager.
-### 2. To use the RVX Manager, the following conditions must be met:
+### 1. This document is a guide on how to build ReVanced Extended using the Revanced Manager.
+### 2. To use the Revanced Manager, the following conditions must be met:
 * Your device must use the arm64-v8a architecture.
 * Your device must be running Android 8.0+
 # Common
@@ -19,8 +19,8 @@
 ![image](https://github.com/YT-Advanced/revanced-documentation/assets/70064328/19a61b82-d9f8-4765-90b3-2af56ddd5647)
 
 ※ You must download the nodpi version.
-### 3. Download [RVX Manager](https://github.com/inotia00/revanced-manager/releases/latest) from the github and install it on your device
-### 4. Launch RVX Manager and Open [Settings] > [Sources]
+### 3. Download [Revanced Manager](https://github.com/revanced/revanced-manager/releases/latest) from the github and install it on your device
+### 4. Launch Revanced Manager and Open [Settings] > [Sources]
 Setting | value
 -- | --
 Patches organization | YT-Advanced
