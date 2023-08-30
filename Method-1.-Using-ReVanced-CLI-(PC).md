@@ -1,5 +1,5 @@
 # Downloading the packages
-* #### [ReVanced CLI](https://github.com/revanced/revanced-cli/releases/latest)
+* #### [ReVanced CLI](https://github.com/rahulkhatri137/revanced-cli/releases/latest)
 * #### [ReVanced Patches](https://github.com/YT-Advanced/ReX-patches/releases/latest)
 * #### [ReVanced Integrations](https://github.com/YT-Advanced/ReX-integrations/releases/latest)
 # Using ReVanced CLI (PC)
