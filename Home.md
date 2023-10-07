@@ -1,6 +1,6 @@
 ReVanced Extended Documentation
 Instructions to build and install ReVanced Extended.
-
+# NOTE: Switch to RVX right now, ReX have been discontinued
 Wiki
 * [Announcement](https://github.com/YT-Advanced/revanced-documentation/wiki/Announcement)
 * [Prerequisites](https://github.com/YT-Advanced/revanced-documentation/wiki/Before-start-(Prerequisites))
