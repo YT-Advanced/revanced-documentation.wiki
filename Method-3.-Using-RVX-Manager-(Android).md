@@ -19,7 +19,7 @@
 ![image](https://github.com/YT-Advanced/revanced-documentation/assets/70064328/19a61b82-d9f8-4765-90b3-2af56ddd5647)
 
 ※ You must download the nodpi version.
-### 3. Download [Revanced Manager](https://github.com/inotia00/revanced-manager/releases/latest) from the github and install it on your device
+### 3. Download [RVX Manager](https://github.com/inotia00/revanced-manager/releases/latest) from the github and install it on your device
 ### 4. Launch Revanced Manager and Open [Settings] > [Sources]
 Setting | value
 -- | --
@@ -27,6 +27,8 @@ Patches organization | YT-Advanced
 Patches source | ReX-patches
 Integrations organization | YT-Advanced
 Integrations source | ReX-integrations
+
+![image](https://github.com/YT-Advanced/revanced-documentation/assets/70064328/ac118c70-1393-4606-b5c3-c646728124a2)
 
 ### 5. Restart the application (Important)
 
